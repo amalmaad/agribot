@@ -1,0 +1,13 @@
+# sensibles
+.env
+
+# runtime / cache
+.gradio/
+__pycache__/
+*.pyc
+
+# données volatiles
+memory.jsonl
+
+# fichiers temporaires Excel (ne PAS ignorer ton vrai .xlsx)
+~$*.xlsx
